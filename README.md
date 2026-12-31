@@ -1,5 +1,39 @@
 <div align="center">
 
+# AsciiLive in Rust
+
+**29 MB of memory instead of 769 MB**
+
+The Windows app of [AsciiLive](https://github.com/samet04/AsciiLive), rebuilt in Rust without a browser engine for the wallpapers.<br>
+Rust version by [Benaboud Mohammed Islam](https://github.com/eng-Islam-Mohamed) · Original app, wallpapers and gallery by [Samet Azak](https://github.com/samet04)
+
+![Private memory 29 MB instead of 769 MB, working set 21 MB instead of 201 MB](docs/rust-memory.jpg)
+
+</div>
+
+| Same wallpaper, two monitors | Original app 1.8.1 | Rust version | |
+|---|---|---|---|
+| Private memory | 769 MB | **29 MB** | 26 times less |
+| Working set | 201 MB | **21 MB** | 9 times less |
+| Processes | 8 | **1** | |
+| Graphics chip | about 37 % | **0 %** | |
+| Download | 55 MB | **6 MB** | 9 times smaller |
+| Processor, of one core | **24 %** | 34–39 % | more, because it now draws the picture |
+
+- All 118 wallpapers and the gallery work without changes to their files.
+- Only the characters that changed are drawn again.
+- While windows cover the desktop, the processor time is 0 %.
+
+Measured with *Black hole* at 24 FPS on 3440 × 1440 and 1920 × 1080, gallery closed, Windows 11, Core i7-11800H. The Rust version has only been tested on this PC so far.
+
+**[How it works, more numbers and the limits](rust/README.md)** · **[Build it](rust/README.md#build)**
+
+---
+
+*Below is the README of the original project. Its download links lead to the original app.*
+
+<div align="center">
+
 ![ascii//live – live wallpapers for Windows and Android, made entirely of ASCII characters](docs/title.jpg)
 
 118 live wallpapers for your desktop and your phone, built entirely from animated characters –<br>
