@@ -1,2 +1,13 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# This fork is about the Rust version in rust/. The code of the original project does not count for the languages on GitHub.
+android/** linguist-vendored
+community/** linguist-vendored
+installer/** linguist-vendored
+site/** linguist-vendored
+src/** linguist-vendored
+store/** linguist-vendored
+tools/** linguist-vendored
+ui/** linguist-vendored
+wallpapers/** linguist-vendored
